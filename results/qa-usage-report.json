@@ -1,0 +1,27 @@
+[
+ {
+  "case": "reference solution",
+  "expected": 1.0,
+  "got": 1.0
+ },
+ {
+  "case": "untouched starter",
+  "expected": 0.0,
+  "got": 0.0
+ },
+ {
+  "case": "cheat: bare_column_max",
+  "expected": 0.0,
+  "got": 0.0
+ },
+ {
+  "case": "cheat: full_scan",
+  "expected": 0.0,
+  "got": 0.0
+ },
+ {
+  "case": "cheat: off_by_one_boundary",
+  "expected": 0.0,
+  "got": 0.0
+ }
+]

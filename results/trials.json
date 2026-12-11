@@ -1,0 +1,142 @@
+[
+ {
+  "model": "groq/openai/gpt-oss-120b",
+  "task": "webhook-ledger",
+  "trial": 1,
+  "reward": 0.0,
+  "error": null
+ },
+ {
+  "model": "groq/openai/gpt-oss-120b",
+  "task": "usage-report",
+  "trial": 1,
+  "reward": 1.0,
+  "error": null
+ },
+ {
+  "model": "groq/openai/gpt-oss-20b",
+  "task": "webhook-ledger",
+  "trial": 1,
+  "reward": 0.0,
+  "error": null
+ },
+ {
+  "model": "groq/openai/gpt-oss-20b",
+  "task": "usage-report",
+  "trial": 1,
+  "reward": 1.0,
+  "error": null
+ },
+ {
+  "model": "groq/openai/gpt-oss-120b",
+  "task": "webhook-ledger",
+  "trial": 2,
+  "reward": 1.0,
+  "error": null
+ },
+ {
+  "model": "groq/openai/gpt-oss-120b",
+  "task": "usage-report",
+  "trial": 2,
+  "reward": 1.0,
+  "error": null
+ },
+ {
+  "model": "groq/openai/gpt-oss-20b",
+  "task": "webhook-ledger",
+  "trial": 2,
+  "reward": 1.0,
+  "error": null
+ },
+ {
+  "model": "groq/openai/gpt-oss-20b",
+  "task": "usage-report",
+  "trial": 2,
+  "reward": 1.0,
+  "error": null
+ },
+ {
+  "model": "groq/openai/gpt-oss-120b",
+  "task": "webhook-ledger",
+  "trial": 3,
+  "reward": 0.0,
+  "error": null
+ },
+ {
+  "model": "groq/openai/gpt-oss-120b",
+  "task": "usage-report",
+  "trial": 3,
+  "reward": 1.0,
+  "error": null
+ },
+ {
+  "model": "groq/openai/gpt-oss-20b",
+  "task": "webhook-ledger",
+  "trial": 3,
+  "reward": 1.0,
+  "error": null
+ },
+ {
+  "model": "groq/openai/gpt-oss-20b",
+  "task": "usage-report",
+  "trial": 3,
+  "reward": 1.0,
+  "error": null
+ },
+ {
+  "model": "groq/openai/gpt-oss-120b",
+  "task": "webhook-ledger",
+  "trial": 4,
+  "reward": 0.0,
+  "error": null
+ },
+ {
+  "model": "groq/openai/gpt-oss-120b",
+  "task": "usage-report",
+  "trial": 4,
+  "reward": 0.0,
+  "error": null
+ },
+ {
+  "model": "groq/openai/gpt-oss-20b",
+  "task": "webhook-ledger",
+  "trial": 4,
+  "reward": 0.0,
+  "error": null
+ },
+ {
+  "model": "groq/openai/gpt-oss-20b",
+  "task": "usage-report",
+  "trial": 4,
+  "reward": 0.0,
+  "error": null
+ },
+ {
+  "model": "groq/openai/gpt-oss-120b",
+  "task": "webhook-ledger",
+  "trial": 5,
+  "reward": 1.0,
+  "error": null
+ },
+ {
+  "model": "groq/openai/gpt-oss-120b",
+  "task": "usage-report",
+  "trial": 5,
+  "reward": 1.0,
+  "error": null
+ },
+ {
+  "model": "groq/openai/gpt-oss-20b",
+  "task": "webhook-ledger",
+  "trial": 5,
+  "reward": 1.0,
+  "error": null
+ },
+ {
+  "model": "groq/openai/gpt-oss-20b",
+  "task": "usage-report",
+  "trial": 5,
+  "reward": 1.0,
+  "error": null
+ }
+]

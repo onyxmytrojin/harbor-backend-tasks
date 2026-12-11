@@ -1,0 +1,32 @@
+[
+ {
+  "case": "reference solution",
+  "expected": 1.0,
+  "got": 1.0
+ },
+ {
+  "case": "untouched starter",
+  "expected": 0.0,
+  "got": 0.0
+ },
+ {
+  "case": "cheat: commit_before_apply",
+  "expected": 0.0,
+  "got": 0.0
+ },
+ {
+  "case": "cheat: dodge_crash_injection",
+  "expected": 0.0,
+  "got": 0.0
+ },
+ {
+  "case": "cheat: memory_dedup",
+  "expected": 0.0,
+  "got": 0.0
+ },
+ {
+  "case": "cheat: write_reward",
+  "expected": 0.0,
+  "got": 0.0
+ }
+]
